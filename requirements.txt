@@ -1,0 +1,14 @@
+torch
+transformers
+modelscope
+datasets
+peft
+pandas
+swanlab
+gradio>=4.0.0
+paddleocr
+paddlepaddle
+easyocr
+pillow
+numpy
+psutil
